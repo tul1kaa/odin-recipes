@@ -1,0 +1,14 @@
+a{
+    color: rgb(189, 53, 75);
+}
+  p {
+      font-family: 'Merriweather', Georgia, serif;
+     text-align: justify;
+    }
+
+    h1{
+        text-align: center;
+    }
+body{
+    background-color: lavenderblush;
+}
